@@ -71,7 +71,7 @@
             <div class="panel-label">氛围套餐（一键切换）</div>
             <button class="hud-more-item" data-preset="rain_gold_chase" type="button">🌧 雨夜曜金 · 追尾</button>
             <button class="hud-more-item" data-preset="fog_cyan_aerial" type="button">🌫 雾夜冰青 · 全景</button>
-            <button class="hud-more-item" data-preset="snow_crimson_hero" type="button">❄ 雪昼绯红 · 仰拍</button>
+            <button class="hud-more-item" data-preset="snow_crimson_hero" type="button">❄ 雪昼绯红 · 追尾</button>
 
             <hr class="hud-divider" />
             <div class="panel-label">速度 / 昼夜</div>
@@ -114,6 +114,25 @@
           </div>
         </div>
       </nav>
+
+      <!-- 左下角技能栏（时间逆转 / 双雄追逐 / 多重分身） -->
+      <aside id="skill-dock" class="skill-dock" aria-label="极速技能栏">
+        <button id="skill-rewind" class="skill-btn skill-rewind" type="button" title="时间逆转">
+          <span class="skill-ring"></span>
+          <span class="skill-icon">⏪</span>
+          <span class="skill-label">逆转</span>
+        </button>
+        <button id="skill-chase" class="skill-btn skill-chase" type="button" title="极速者追逐碰撞">
+          <span class="skill-ring"></span>
+          <span class="skill-icon">⚔</span>
+          <span class="skill-label">追逐</span>
+        </button>
+        <button id="skill-clone" class="skill-btn skill-clone" type="button" title="多重残影分身">
+          <span class="skill-ring"></span>
+          <span class="skill-icon">✦</span>
+          <span id="skill-clone-label" class="skill-label">分身</span>
+        </button>
+      </aside>
 
       <!-- 可选验收安全框（默认关闭，开启后标出抖音右侧原生互动栏与底部文案区） -->
       <div id="safe-guides" class="safe-guides" hidden>

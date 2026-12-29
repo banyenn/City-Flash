@@ -39,7 +39,7 @@ export const CITY_REGISTRY: CityManifestEntry[] = [
     region: 'cn',
     glbUrl: './models/shanghai.glb',
     configUrl: './models/shanghai.json',
-    ready: false,
+    ready: true,
   },
   {
     id: 'beijing',
@@ -48,7 +48,7 @@ export const CITY_REGISTRY: CityManifestEntry[] = [
     region: 'cn',
     glbUrl: './models/beijing.glb',
     configUrl: './models/beijing.json',
-    ready: false,
+    ready: true,
   },
   {
     id: 'guangzhou',
@@ -57,7 +57,7 @@ export const CITY_REGISTRY: CityManifestEntry[] = [
     region: 'cn',
     glbUrl: './models/guangzhou.glb',
     configUrl: './models/guangzhou.json',
-    ready: false,
+    ready: true,
   },
   {
     id: 'shenzhen',
@@ -66,7 +66,7 @@ export const CITY_REGISTRY: CityManifestEntry[] = [
     region: 'cn',
     glbUrl: './models/shenzhen.glb',
     configUrl: './models/shenzhen.json',
-    ready: false,
+    ready: true,
   },
   {
     id: 'hongkong',
@@ -75,7 +75,7 @@ export const CITY_REGISTRY: CityManifestEntry[] = [
     region: 'cn',
     glbUrl: './models/hongkong.glb',
     configUrl: './models/hongkong.json',
-    ready: false,
+    ready: true,
   },
 
   // === 国内核心新一线 / 高识别度城市 ===
@@ -86,7 +86,7 @@ export const CITY_REGISTRY: CityManifestEntry[] = [
     region: 'cn',
     glbUrl: './models/chongqing.glb',
     configUrl: './models/chongqing.json',
-    ready: false,
+    ready: true,
   },
   {
     id: 'chengdu',
@@ -95,7 +95,7 @@ export const CITY_REGISTRY: CityManifestEntry[] = [
     region: 'cn',
     glbUrl: './models/chengdu.glb',
     configUrl: './models/chengdu.json',
-    ready: false,
+    ready: true,
   },
   {
     id: 'hangzhou',
@@ -104,7 +104,7 @@ export const CITY_REGISTRY: CityManifestEntry[] = [
     region: 'cn',
     glbUrl: './models/hangzhou.glb',
     configUrl: './models/hangzhou.json',
-    ready: false,
+    ready: true,
   },
   {
     id: 'wuhan',
@@ -113,7 +113,7 @@ export const CITY_REGISTRY: CityManifestEntry[] = [
     region: 'cn',
     glbUrl: './models/wuhan.glb',
     configUrl: './models/wuhan.json',
-    ready: false,
+    ready: true,
   },
   {
     id: 'nanjing',
@@ -122,7 +122,7 @@ export const CITY_REGISTRY: CityManifestEntry[] = [
     region: 'cn',
     glbUrl: './models/nanjing.glb',
     configUrl: './models/nanjing.json',
-    ready: false,
+    ready: true,
   },
   {
     id: 'xian',
@@ -131,7 +131,7 @@ export const CITY_REGISTRY: CityManifestEntry[] = [
     region: 'cn',
     glbUrl: './models/xian.glb',
     configUrl: './models/xian.json',
-    ready: false,
+    ready: true,
   },
   {
     id: 'tianjin',
@@ -140,7 +140,7 @@ export const CITY_REGISTRY: CityManifestEntry[] = [
     region: 'cn',
     glbUrl: './models/tianjin.glb',
     configUrl: './models/tianjin.json',
-    ready: false,
+    ready: true,
   },
   {
     id: 'suzhou',
@@ -149,7 +149,7 @@ export const CITY_REGISTRY: CityManifestEntry[] = [
     region: 'cn',
     glbUrl: './models/suzhou.glb',
     configUrl: './models/suzhou.json',
-    ready: false,
+    ready: true,
   },
   {
     id: 'changsha',
@@ -158,7 +158,7 @@ export const CITY_REGISTRY: CityManifestEntry[] = [
     region: 'cn',
     glbUrl: './models/changsha.glb',
     configUrl: './models/changsha.json',
-    ready: false,
+    ready: true,
   },
 
   // === 国际著名城市 ===
@@ -169,7 +169,7 @@ export const CITY_REGISTRY: CityManifestEntry[] = [
     region: 'intl',
     glbUrl: './models/newyork.glb',
     configUrl: './models/newyork.json',
-    ready: false,
+    ready: true,
   },
   {
     id: 'tokyo',
@@ -178,7 +178,7 @@ export const CITY_REGISTRY: CityManifestEntry[] = [
     region: 'intl',
     glbUrl: './models/tokyo.glb',
     configUrl: './models/tokyo.json',
-    ready: false,
+    ready: true,
   },
   {
     id: 'london',
@@ -187,6 +187,6 @@ export const CITY_REGISTRY: CityManifestEntry[] = [
     region: 'intl',
     glbUrl: './models/london.glb',
     configUrl: './models/london.json',
-    ready: false,
+    ready: true,
   },
 ];

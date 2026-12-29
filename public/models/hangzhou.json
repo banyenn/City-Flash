@@ -1,0 +1,2737 @@
+{
+  "id": "hangzhou",
+  "name": "杭州",
+  "subtitle": "钱江新城 · 大莲花",
+  "worldWidth": 420,
+  "worldDepth": 470,
+  "cameraPos": [
+    8,
+    130,
+    196
+  ],
+  "cameraTarget": [
+    0,
+    18,
+    -20
+  ],
+  "cameraFov": 46,
+  "nodes": [
+    {
+      "id": "qingchun_s9",
+      "x": -46,
+      "z": 98,
+      "kind": "entry"
+    },
+    {
+      "id": "fuchun_s9",
+      "x": -22,
+      "z": 98,
+      "kind": "entry"
+    },
+    {
+      "id": "axis_s9",
+      "x": 0,
+      "z": 98,
+      "kind": "entry"
+    },
+    {
+      "id": "zhijiang_s9",
+      "x": 22,
+      "z": 98,
+      "kind": "entry"
+    },
+    {
+      "id": "aoti_s9",
+      "x": 46,
+      "z": 98,
+      "kind": "entry"
+    },
+    {
+      "id": "qingchun_s8",
+      "x": -46,
+      "z": 68,
+      "kind": "intersection"
+    },
+    {
+      "id": "fuchun_s8",
+      "x": -22,
+      "z": 68,
+      "kind": "intersection"
+    },
+    {
+      "id": "axis_s8",
+      "x": 0,
+      "z": 68,
+      "kind": "intersection"
+    },
+    {
+      "id": "zhijiang_s8",
+      "x": 22,
+      "z": 68,
+      "kind": "intersection"
+    },
+    {
+      "id": "aoti_s8",
+      "x": 46,
+      "z": 68,
+      "kind": "intersection"
+    },
+    {
+      "id": "qingchun_s7",
+      "x": -46,
+      "z": 38,
+      "kind": "intersection"
+    },
+    {
+      "id": "fuchun_s7",
+      "x": -22,
+      "z": 38,
+      "kind": "intersection"
+    },
+    {
+      "id": "axis_s7",
+      "x": 0,
+      "z": 38,
+      "kind": "intersection"
+    },
+    {
+      "id": "zhijiang_s7",
+      "x": 22,
+      "z": 38,
+      "kind": "intersection"
+    },
+    {
+      "id": "aoti_s7",
+      "x": 46,
+      "z": 38,
+      "kind": "intersection"
+    },
+    {
+      "id": "qingchun_s6",
+      "x": -46,
+      "z": 10,
+      "kind": "intersection"
+    },
+    {
+      "id": "fuchun_s6",
+      "x": -22,
+      "z": 10,
+      "kind": "intersection"
+    },
+    {
+      "id": "axis_s6",
+      "x": 0,
+      "z": 10,
+      "kind": "intersection"
+    },
+    {
+      "id": "zhijiang_s6",
+      "x": 22,
+      "z": 10,
+      "kind": "intersection"
+    },
+    {
+      "id": "aoti_s6",
+      "x": 46,
+      "z": 10,
+      "kind": "intersection"
+    },
+    {
+      "id": "qingchun_s5",
+      "x": -46,
+      "z": -18,
+      "kind": "intersection"
+    },
+    {
+      "id": "fuchun_s5",
+      "x": -22,
+      "z": -18,
+      "kind": "intersection"
+    },
+    {
+      "id": "axis_s5",
+      "x": 0,
+      "z": -18,
+      "kind": "intersection"
+    },
+    {
+      "id": "zhijiang_s5",
+      "x": 22,
+      "z": -18,
+      "kind": "intersection"
+    },
+    {
+      "id": "aoti_s5",
+      "x": 46,
+      "z": -18,
+      "kind": "intersection"
+    },
+    {
+      "id": "qingchun_s4",
+      "x": -46,
+      "z": -48,
+      "kind": "intersection"
+    },
+    {
+      "id": "fuchun_s4",
+      "x": -22,
+      "z": -48,
+      "kind": "intersection"
+    },
+    {
+      "id": "axis_s4",
+      "x": 0,
+      "z": -48,
+      "kind": "intersection"
+    },
+    {
+      "id": "zhijiang_s4",
+      "x": 22,
+      "z": -48,
+      "kind": "intersection"
+    },
+    {
+      "id": "aoti_s4",
+      "x": 46,
+      "z": -48,
+      "kind": "intersection"
+    },
+    {
+      "id": "qingchun_s3",
+      "x": -46,
+      "z": -82,
+      "kind": "intersection"
+    },
+    {
+      "id": "fuchun_s3",
+      "x": -22,
+      "z": -82,
+      "kind": "intersection"
+    },
+    {
+      "id": "axis_s3",
+      "x": 0,
+      "z": -82,
+      "kind": "intersection"
+    },
+    {
+      "id": "zhijiang_s3",
+      "x": 22,
+      "z": -82,
+      "kind": "intersection"
+    },
+    {
+      "id": "aoti_s3",
+      "x": 46,
+      "z": -82,
+      "kind": "intersection"
+    },
+    {
+      "id": "qingchun_s2",
+      "x": -46,
+      "z": -122,
+      "kind": "intersection"
+    },
+    {
+      "id": "fuchun_s2",
+      "x": -22,
+      "z": -122,
+      "kind": "intersection"
+    },
+    {
+      "id": "axis_s2",
+      "x": 0,
+      "z": -122,
+      "kind": "intersection"
+    },
+    {
+      "id": "zhijiang_s2",
+      "x": 22,
+      "z": -122,
+      "kind": "intersection"
+    },
+    {
+      "id": "aoti_s2",
+      "x": 46,
+      "z": -122,
+      "kind": "intersection"
+    },
+    {
+      "id": "qingchun_s1",
+      "x": -46,
+      "z": -166,
+      "kind": "intersection"
+    },
+    {
+      "id": "fuchun_s1",
+      "x": -22,
+      "z": -166,
+      "kind": "intersection"
+    },
+    {
+      "id": "axis_s1",
+      "x": 0,
+      "z": -166,
+      "kind": "intersection"
+    },
+    {
+      "id": "zhijiang_s1",
+      "x": 22,
+      "z": -166,
+      "kind": "intersection"
+    },
+    {
+      "id": "aoti_s1",
+      "x": 46,
+      "z": -166,
+      "kind": "intersection"
+    },
+    {
+      "id": "qingchun_far1",
+      "x": -46,
+      "z": -212,
+      "kind": "exit"
+    },
+    {
+      "id": "fuchun_far1",
+      "x": -22,
+      "z": -212,
+      "kind": "exit"
+    },
+    {
+      "id": "axis_far1",
+      "x": 0,
+      "z": -212,
+      "kind": "exit"
+    },
+    {
+      "id": "zhijiang_far1",
+      "x": 22,
+      "z": -212,
+      "kind": "exit"
+    },
+    {
+      "id": "aoti_far1",
+      "x": 46,
+      "z": -212,
+      "kind": "exit"
+    }
+  ],
+  "edges": [
+    {
+      "from": "qingchun_s9",
+      "to": "qingchun_s8",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "qingchun_s8",
+      "to": "qingchun_s7",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "qingchun_s7",
+      "to": "qingchun_s6",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "qingchun_s6",
+      "to": "qingchun_s5",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "qingchun_s5",
+      "to": "qingchun_s4",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "qingchun_s4",
+      "to": "qingchun_s3",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "qingchun_s3",
+      "to": "qingchun_s2",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "qingchun_s2",
+      "to": "qingchun_s1",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "qingchun_s1",
+      "to": "qingchun_far1",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "fuchun_s9",
+      "to": "fuchun_s8",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "fuchun_s8",
+      "to": "fuchun_s7",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "fuchun_s7",
+      "to": "fuchun_s6",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "fuchun_s6",
+      "to": "fuchun_s5",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "fuchun_s5",
+      "to": "fuchun_s4",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "fuchun_s4",
+      "to": "fuchun_s3",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "fuchun_s3",
+      "to": "fuchun_s2",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "fuchun_s2",
+      "to": "fuchun_s1",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "fuchun_s1",
+      "to": "fuchun_far1",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "axis_s9",
+      "to": "axis_s8",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "axis_s8",
+      "to": "axis_s7",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "axis_s7",
+      "to": "axis_s6",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "axis_s6",
+      "to": "axis_s5",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "axis_s5",
+      "to": "axis_s4",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "axis_s4",
+      "to": "axis_s3",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "axis_s3",
+      "to": "axis_s2",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "axis_s2",
+      "to": "axis_s1",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "axis_s1",
+      "to": "axis_far1",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "zhijiang_s9",
+      "to": "zhijiang_s8",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "zhijiang_s8",
+      "to": "zhijiang_s7",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "zhijiang_s7",
+      "to": "zhijiang_s6",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "zhijiang_s6",
+      "to": "zhijiang_s5",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "zhijiang_s5",
+      "to": "zhijiang_s4",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "zhijiang_s4",
+      "to": "zhijiang_s3",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "zhijiang_s3",
+      "to": "zhijiang_s2",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "zhijiang_s2",
+      "to": "zhijiang_s1",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "zhijiang_s1",
+      "to": "zhijiang_far1",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "aoti_s9",
+      "to": "aoti_s8",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "aoti_s8",
+      "to": "aoti_s7",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "aoti_s7",
+      "to": "aoti_s6",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "aoti_s6",
+      "to": "aoti_s5",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "aoti_s5",
+      "to": "aoti_s4",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "aoti_s4",
+      "to": "aoti_s3",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "aoti_s3",
+      "to": "aoti_s2",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "aoti_s2",
+      "to": "aoti_s1",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "aoti_s1",
+      "to": "aoti_far1",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "qingchun_s9",
+      "to": "fuchun_s9",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "fuchun_s9",
+      "to": "axis_s9",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "axis_s9",
+      "to": "zhijiang_s9",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "zhijiang_s9",
+      "to": "aoti_s9",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "qingchun_s8",
+      "to": "fuchun_s8",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "fuchun_s8",
+      "to": "axis_s8",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "axis_s8",
+      "to": "zhijiang_s8",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "zhijiang_s8",
+      "to": "aoti_s8",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "qingchun_s7",
+      "to": "fuchun_s7",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "fuchun_s7",
+      "to": "axis_s7",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "axis_s7",
+      "to": "zhijiang_s7",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "zhijiang_s7",
+      "to": "aoti_s7",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "qingchun_s6",
+      "to": "fuchun_s6",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "fuchun_s6",
+      "to": "axis_s6",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "axis_s6",
+      "to": "zhijiang_s6",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "zhijiang_s6",
+      "to": "aoti_s6",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "qingchun_s5",
+      "to": "fuchun_s5",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "fuchun_s5",
+      "to": "axis_s5",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "axis_s5",
+      "to": "zhijiang_s5",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "zhijiang_s5",
+      "to": "aoti_s5",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "qingchun_s4",
+      "to": "fuchun_s4",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "fuchun_s4",
+      "to": "axis_s4",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "axis_s4",
+      "to": "zhijiang_s4",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "zhijiang_s4",
+      "to": "aoti_s4",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "qingchun_s3",
+      "to": "fuchun_s3",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "fuchun_s3",
+      "to": "axis_s3",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "axis_s3",
+      "to": "zhijiang_s3",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "zhijiang_s3",
+      "to": "aoti_s3",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "qingchun_s2",
+      "to": "fuchun_s2",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "fuchun_s2",
+      "to": "axis_s2",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "axis_s2",
+      "to": "zhijiang_s2",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "zhijiang_s2",
+      "to": "aoti_s2",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "qingchun_s1",
+      "to": "fuchun_s1",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "fuchun_s1",
+      "to": "axis_s1",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "axis_s1",
+      "to": "zhijiang_s1",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "zhijiang_s1",
+      "to": "aoti_s1",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "qingchun_far1",
+      "to": "fuchun_far1",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "fuchun_far1",
+      "to": "axis_far1",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "axis_far1",
+      "to": "zhijiang_far1",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "zhijiang_far1",
+      "to": "aoti_far1",
+      "width": 4.2,
+      "tier": "street"
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "hz_globe",
+      "name": "杭州洲际酒店 (大金球)",
+      "kind": "setback_tower",
+      "x": 0,
+      "z": -6,
+      "width": 13.5,
+      "depth": 13.5,
+      "height": 58
+    },
+    {
+      "id": "hz_lotus",
+      "name": "奥体中心大莲花",
+      "kind": "setback_tower",
+      "x": 0,
+      "z": 78,
+      "width": 18.0,
+      "depth": 18.0,
+      "height": 34
+    },
+    {
+      "id": "hz_gate",
+      "name": "杭州之门",
+      "kind": "setback_tower",
+      "x": 28,
+      "z": 76,
+      "width": 15.0,
+      "depth": 10.6,
+      "height": 74
+    },
+    {
+      "id": "hz_raffles",
+      "name": "杭州来福士双塔",
+      "kind": "setback_tower",
+      "x": -24,
+      "z": -22,
+      "width": 14.0,
+      "depth": 9.8,
+      "height": 68
+    }
+  ],
+  "blocks": [
+    {
+      "x": -34.0,
+      "z": 83.0,
+      "width": 16.8,
+      "depth": 23.0,
+      "zone": "midtown"
+    },
+    {
+      "x": -11.0,
+      "z": 83.0,
+      "width": 14.8,
+      "depth": 23.0,
+      "zone": "midtown"
+    },
+    {
+      "x": 11.0,
+      "z": 83.0,
+      "width": 14.8,
+      "depth": 23.0,
+      "zone": "midtown"
+    },
+    {
+      "x": 34.0,
+      "z": 83.0,
+      "width": 16.8,
+      "depth": 23.0,
+      "zone": "midtown"
+    },
+    {
+      "x": -34.0,
+      "z": -4.0,
+      "width": 16.8,
+      "depth": 21.0,
+      "zone": "cbd"
+    },
+    {
+      "x": -11.0,
+      "z": -4.0,
+      "width": 14.8,
+      "depth": 21.0,
+      "zone": "cbd"
+    },
+    {
+      "x": 11.0,
+      "z": -4.0,
+      "width": 14.8,
+      "depth": 21.0,
+      "zone": "cbd"
+    },
+    {
+      "x": 34.0,
+      "z": -4.0,
+      "width": 16.8,
+      "depth": 21.0,
+      "zone": "cbd"
+    },
+    {
+      "x": -34.0,
+      "z": -33.0,
+      "width": 16.8,
+      "depth": 23.0,
+      "zone": "cbd"
+    },
+    {
+      "x": -11.0,
+      "z": -33.0,
+      "width": 14.8,
+      "depth": 23.0,
+      "zone": "cbd"
+    },
+    {
+      "x": 11.0,
+      "z": -33.0,
+      "width": 14.8,
+      "depth": 23.0,
+      "zone": "cbd"
+    },
+    {
+      "x": 34.0,
+      "z": -33.0,
+      "width": 16.8,
+      "depth": 23.0,
+      "zone": "cbd"
+    },
+    {
+      "x": -34.0,
+      "z": -65.0,
+      "width": 16.8,
+      "depth": 27.0,
+      "zone": "midtown"
+    },
+    {
+      "x": -11.0,
+      "z": -65.0,
+      "width": 14.8,
+      "depth": 27.0,
+      "zone": "midtown"
+    },
+    {
+      "x": 11.0,
+      "z": -65.0,
+      "width": 14.8,
+      "depth": 27.0,
+      "zone": "midtown"
+    },
+    {
+      "x": 34.0,
+      "z": -65.0,
+      "width": 16.8,
+      "depth": 27.0,
+      "zone": "midtown"
+    },
+    {
+      "x": -34.0,
+      "z": -102.0,
+      "width": 16.8,
+      "depth": 33.0,
+      "zone": "midtown"
+    },
+    {
+      "x": -11.0,
+      "z": -102.0,
+      "width": 14.8,
+      "depth": 33.0,
+      "zone": "midtown"
+    },
+    {
+      "x": 11.0,
+      "z": -102.0,
+      "width": 14.8,
+      "depth": 33.0,
+      "zone": "midtown"
+    },
+    {
+      "x": 34.0,
+      "z": -102.0,
+      "width": 16.8,
+      "depth": 33.0,
+      "zone": "midtown"
+    },
+    {
+      "x": -34.0,
+      "z": -144.0,
+      "width": 16.8,
+      "depth": 37.0,
+      "zone": "residential"
+    },
+    {
+      "x": -11.0,
+      "z": -144.0,
+      "width": 14.8,
+      "depth": 37.0,
+      "zone": "residential"
+    },
+    {
+      "x": 11.0,
+      "z": -144.0,
+      "width": 14.8,
+      "depth": 37.0,
+      "zone": "residential"
+    },
+    {
+      "x": 34.0,
+      "z": -144.0,
+      "width": 16.8,
+      "depth": 37.0,
+      "zone": "residential"
+    },
+    {
+      "x": -34.0,
+      "z": -189.0,
+      "width": 16.8,
+      "depth": 39.0,
+      "zone": "residential"
+    },
+    {
+      "x": -11.0,
+      "z": -189.0,
+      "width": 14.8,
+      "depth": 39.0,
+      "zone": "residential"
+    },
+    {
+      "x": 11.0,
+      "z": -189.0,
+      "width": 14.8,
+      "depth": 39.0,
+      "zone": "residential"
+    },
+    {
+      "x": 34.0,
+      "z": -189.0,
+      "width": 16.8,
+      "depth": 39.0,
+      "zone": "residential"
+    },
+    {
+      "x": -168,
+      "z": 106,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -168,
+      "z": 87,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -168,
+      "z": 68,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -168,
+      "z": 11,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -168,
+      "z": -8,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -168,
+      "z": -27,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -168,
+      "z": -46,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -168,
+      "z": -65,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -168,
+      "z": -84,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -168,
+      "z": -103,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -168,
+      "z": -122,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -168,
+      "z": -141,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -168,
+      "z": -160,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -168,
+      "z": -179,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -168,
+      "z": -198,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -168,
+      "z": -217,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -168,
+      "z": -236,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -168,
+      "z": -255,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -149,
+      "z": 106,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -149,
+      "z": 87,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -149,
+      "z": 68,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -149,
+      "z": 11,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -149,
+      "z": -8,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -149,
+      "z": -27,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -149,
+      "z": -46,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -149,
+      "z": -65,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -149,
+      "z": -84,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -149,
+      "z": -103,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -149,
+      "z": -122,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -149,
+      "z": -141,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -149,
+      "z": -160,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -149,
+      "z": -179,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -149,
+      "z": -198,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -149,
+      "z": -217,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -149,
+      "z": -236,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -149,
+      "z": -255,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -130,
+      "z": 106,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -130,
+      "z": 87,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -130,
+      "z": 68,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -130,
+      "z": 11,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -130,
+      "z": -8,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -130,
+      "z": -27,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -130,
+      "z": -46,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -130,
+      "z": -65,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -130,
+      "z": -84,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -130,
+      "z": -103,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -130,
+      "z": -122,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -130,
+      "z": -141,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -130,
+      "z": -160,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -130,
+      "z": -179,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -130,
+      "z": -198,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -130,
+      "z": -217,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -130,
+      "z": -236,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -130,
+      "z": -255,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -111,
+      "z": 106,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -111,
+      "z": 87,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -111,
+      "z": 68,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -111,
+      "z": 11,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -111,
+      "z": -8,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -111,
+      "z": -27,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -111,
+      "z": -46,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -111,
+      "z": -65,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -111,
+      "z": -84,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -111,
+      "z": -103,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -111,
+      "z": -122,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -111,
+      "z": -141,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -111,
+      "z": -160,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -111,
+      "z": -179,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -111,
+      "z": -198,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -111,
+      "z": -217,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -111,
+      "z": -236,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -111,
+      "z": -255,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -92,
+      "z": 106,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -92,
+      "z": 87,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -92,
+      "z": 68,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -92,
+      "z": 11,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -92,
+      "z": -8,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -92,
+      "z": -27,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -92,
+      "z": -46,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -92,
+      "z": -65,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -92,
+      "z": -84,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -92,
+      "z": -103,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -92,
+      "z": -122,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -92,
+      "z": -141,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -92,
+      "z": -160,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -92,
+      "z": -179,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -92,
+      "z": -198,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -92,
+      "z": -217,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -92,
+      "z": -236,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -92,
+      "z": -255,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -73,
+      "z": 106,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -73,
+      "z": 87,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -73,
+      "z": 68,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -73,
+      "z": 11,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -73,
+      "z": -8,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -73,
+      "z": -27,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -73,
+      "z": -46,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -73,
+      "z": -65,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -73,
+      "z": -84,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -73,
+      "z": -103,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": -73,
+      "z": -122,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -73,
+      "z": -141,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -73,
+      "z": -160,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -73,
+      "z": -179,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -73,
+      "z": -198,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -73,
+      "z": -217,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -73,
+      "z": -236,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -73,
+      "z": -255,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 58,
+      "z": 106,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 58,
+      "z": 87,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 58,
+      "z": 68,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 58,
+      "z": 11,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 58,
+      "z": -8,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 58,
+      "z": -27,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 58,
+      "z": -46,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 58,
+      "z": -65,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 58,
+      "z": -84,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 58,
+      "z": -103,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 58,
+      "z": -122,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 58,
+      "z": -141,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 58,
+      "z": -160,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 58,
+      "z": -179,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 58,
+      "z": -198,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 58,
+      "z": -217,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 58,
+      "z": -236,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 58,
+      "z": -255,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 77,
+      "z": 106,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 77,
+      "z": 87,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 77,
+      "z": 68,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 77,
+      "z": 11,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 77,
+      "z": -8,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 77,
+      "z": -27,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 77,
+      "z": -46,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 77,
+      "z": -65,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 77,
+      "z": -84,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 77,
+      "z": -103,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 77,
+      "z": -122,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 77,
+      "z": -141,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 77,
+      "z": -160,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 77,
+      "z": -179,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 77,
+      "z": -198,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 77,
+      "z": -217,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 77,
+      "z": -236,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 77,
+      "z": -255,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 96,
+      "z": 106,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 96,
+      "z": 87,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 96,
+      "z": 68,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 96,
+      "z": 11,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 96,
+      "z": -8,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 96,
+      "z": -27,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 96,
+      "z": -46,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 96,
+      "z": -65,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 96,
+      "z": -84,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 96,
+      "z": -103,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 96,
+      "z": -122,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 96,
+      "z": -141,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 96,
+      "z": -160,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 96,
+      "z": -179,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 96,
+      "z": -198,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 96,
+      "z": -217,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 96,
+      "z": -236,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 96,
+      "z": -255,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 115,
+      "z": 106,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 115,
+      "z": 87,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 115,
+      "z": 68,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 115,
+      "z": 11,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 115,
+      "z": -8,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 115,
+      "z": -27,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 115,
+      "z": -46,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 115,
+      "z": -65,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 115,
+      "z": -84,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 115,
+      "z": -103,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 115,
+      "z": -122,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 115,
+      "z": -141,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 115,
+      "z": -160,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 115,
+      "z": -179,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 115,
+      "z": -198,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 115,
+      "z": -217,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 115,
+      "z": -236,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 115,
+      "z": -255,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 134,
+      "z": 106,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 134,
+      "z": 87,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 134,
+      "z": 68,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 134,
+      "z": 11,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 134,
+      "z": -8,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 134,
+      "z": -27,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 134,
+      "z": -46,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 134,
+      "z": -65,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 134,
+      "z": -84,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 134,
+      "z": -103,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 134,
+      "z": -122,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 134,
+      "z": -141,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 134,
+      "z": -160,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 134,
+      "z": -179,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 134,
+      "z": -198,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 134,
+      "z": -217,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 134,
+      "z": -236,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 134,
+      "z": -255,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 153,
+      "z": 106,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 153,
+      "z": 87,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 153,
+      "z": 68,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 153,
+      "z": 11,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 153,
+      "z": -8,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 153,
+      "z": -27,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 153,
+      "z": -46,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 153,
+      "z": -65,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 153,
+      "z": -84,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 153,
+      "z": -103,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "midtown"
+    },
+    {
+      "x": 153,
+      "z": -122,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 153,
+      "z": -141,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 153,
+      "z": -160,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 153,
+      "z": -179,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 153,
+      "z": -198,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 153,
+      "z": -217,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 153,
+      "z": -236,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 153,
+      "z": -255,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    }
+  ],
+  "freewayCurves": [
+    {
+      "points": [
+        [
+          -175,
+          6.2,
+          36
+        ],
+        [
+          -30,
+          7.6,
+          36
+        ],
+        [
+          40,
+          7.6,
+          36
+        ],
+        [
+          175,
+          6.0,
+          36
+        ]
+      ],
+      "width": 8.6
+    }
+  ],
+  "heroFallbackRoute": [
+    "axis_s9",
+    "axis_s8",
+    "axis_s7",
+    "zhijiang_s7",
+    "zhijiang_s6",
+    "zhijiang_s5",
+    "axis_s5",
+    "axis_s4",
+    "zhijiang_s4",
+    "zhijiang_s3",
+    "zhijiang_s2",
+    "axis_s2",
+    "axis_s1",
+    "zhijiang_s1",
+    "zhijiang_far1"
+  ],
+  "recommendedRoutes": [
+    {
+      "id": "hangzhou_landmarks",
+      "name": "日月同辉",
+      "desc": "从大莲花跨钱塘江直穿大金球与双塔",
+      "nodeIds": [
+        "axis_s9",
+        "axis_s8",
+        "axis_s7",
+        "zhijiang_s7",
+        "zhijiang_s6",
+        "zhijiang_s5",
+        "axis_s5",
+        "axis_s4",
+        "zhijiang_s4",
+        "zhijiang_s3",
+        "zhijiang_s2",
+        "axis_s2",
+        "axis_s1",
+        "zhijiang_s1",
+        "zhijiang_far1"
+      ]
+    },
+    {
+      "id": "hangzhou_zigzag",
+      "name": "钱塘蛇形",
+      "desc": "沿钱江新城与奥体两岸满幅折返",
+      "nodeIds": [
+        "qingchun_s9",
+        "fuchun_s9",
+        "axis_s9",
+        "zhijiang_s9",
+        "aoti_s9",
+        "aoti_s8",
+        "zhijiang_s8",
+        "axis_s8",
+        "fuchun_s8",
+        "qingchun_s8",
+        "qingchun_s7",
+        "fuchun_s7",
+        "axis_s7",
+        "zhijiang_s7",
+        "aoti_s7",
+        "aoti_s6",
+        "zhijiang_s6",
+        "axis_s6",
+        "fuchun_s6",
+        "qingchun_s6",
+        "qingchun_s5",
+        "fuchun_s5",
+        "axis_s5",
+        "zhijiang_s5",
+        "aoti_s5",
+        "aoti_s4",
+        "zhijiang_s4",
+        "axis_s4",
+        "fuchun_s4",
+        "qingchun_s4",
+        "qingchun_s3",
+        "fuchun_s3",
+        "axis_s3",
+        "zhijiang_s3",
+        "aoti_s3",
+        "aoti_s2",
+        "aoti_s1",
+        "zhijiang_s1",
+        "axis_s1",
+        "fuchun_s1",
+        "qingchun_s1",
+        "qingchun_far1"
+      ]
+    },
+    {
+      "id": "hangzhou_flank",
+      "name": "之门冲刺",
+      "desc": "贴近杭州之门与来福士双塔",
+      "nodeIds": [
+        "qingchun_s9",
+        "qingchun_s8",
+        "qingchun_s7",
+        "qingchun_s6",
+        "fuchun_s6",
+        "axis_s6",
+        "axis_s5",
+        "axis_s4",
+        "axis_s3",
+        "axis_s2",
+        "axis_s1",
+        "axis_far1"
+      ]
+    },
+    {
+      "id": "hangzhou_axis",
+      "name": "新城中轴",
+      "desc": "直线爆冲飞越钱塘江",
+      "nodeIds": [
+        "axis_s9",
+        "axis_s8",
+        "axis_s7",
+        "axis_s6",
+        "axis_s5",
+        "axis_s4",
+        "axis_s3",
+        "axis_s2",
+        "axis_s1",
+        "axis_far1"
+      ]
+    }
+  ]
+}

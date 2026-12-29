@@ -12,6 +12,7 @@ import { loadCityHandle, type LoadedCityHandle } from './city/cityLoader';
 import { createCityEnvMaps } from './city/envMap';
 import { analyzeRoute, buildSampledPath, pickRandomHeroRoute } from './core/routing';
 import { RunnerVfxSystem } from './core/runnerVfx';
+import { CloneSplitSystem } from './core/skillEffects';
 import { WeatherSystem } from './core/weather';
 import { SoundEngine } from './audio/soundEngine';
 import { HUD_HOST_STORAGE_KEY, resolveHudHostProfile } from './platform/hudHost';
@@ -89,6 +90,16 @@ scene.add(weatherSys.group);
 const vfx = new RunnerVfxSystem(SUITS.gold);
 scene.add(vfx.group);
 
+// 第二名极速者（追逐技能）与轻量多重残影分身系统（零额外 PointLight）
+const rivalVfx = new RunnerVfxSystem(SUITS.crimson);
+scene.add(rivalVfx.group);
+const cloneSys = new CloneSplitSystem();
+scene.add(cloneSys.group);
+
+const CLONE_TIERS = [2, 4, 8];
+let cloneTierIdx = 0;
+let chaseClashFired = false;
+
 // 跨平台录屏 / 海报导出适配层（抖音小游戏自动走原生录屏直发，H5 降级高清海报）
 const recorder = new CrossPlatformRecorder();
 const btnShareRun = document.querySelector<HTMLButtonElement>('#btn-share-run')!;
@@ -110,11 +121,10 @@ const SPEED_PRESETS = [
   { mul: 2.0, icon: '2×', label: '神速' },
 ];
 let speedIdx = 0;
-type CamMode = 'aerial' | 'chase' | 'hero';
+type CamMode = 'aerial' | 'chase';
 const CAM_MODES: Array<{ id: CamMode; label: string }> = [
   { id: 'aerial', label: '全景' },
   { id: 'chase', label: '追尾' },
-  { id: 'hero', label: '仰拍' },
 ];
 let camModeIdx = 0;
 const curCamPos = new THREE.Vector3(...LOS_ANGELES_CONFIG.cameraPos);
@@ -134,6 +144,7 @@ function syncEnvironment(): void {
   cityHandle?.applyAtmosphere(timeOfDay, weather);
   weatherSys.apply(timeOfDay, weather);
   vfx.setEnvironment(timeOfDay, weather);
+  rivalVfx.setEnvironment(timeOfDay, weather);
   scene.environment = timeOfDay === 'night' ? envMaps.night : envMaps.day;
   renderer.toneMappingExposure = timeOfDay === 'night' ? 1.14 : 1.0;
 
@@ -385,7 +396,7 @@ btnSettings.addEventListener('click', (e) => {
 const PRESETS: Record<string, { time: TimeOfDay; weather: WeatherMode; suit: SuitId; cam: number; speed: number }> = {
   rain_gold_chase: { time: 'night', weather: 'rain', suit: 'gold', cam: 1, speed: 1 },
   fog_cyan_aerial: { time: 'night', weather: 'fog', suit: 'cyan', cam: 0, speed: 0 },
-  snow_crimson_hero: { time: 'day', weather: 'snow', suit: 'crimson', cam: 2, speed: 2 },
+  snow_crimson_hero: { time: 'day', weather: 'snow', suit: 'crimson', cam: 1, speed: 2 },
 };
 
 document.querySelectorAll<HTMLButtonElement>('[data-preset]').forEach((btn) => {
@@ -485,6 +496,46 @@ btnMusicStyle.addEventListener('click', () => {
   btnMusicStyle.classList.toggle('active', st.id === 'hybrid');
 });
 
+// 左下角 3 个极速技能按钮（时间逆转 / 双雄追逐 / 多重分身）
+const btnSkillRewind = document.querySelector<HTMLButtonElement>('#skill-rewind');
+const btnSkillChase = document.querySelector<HTMLButtonElement>('#skill-chase');
+const btnSkillClone = document.querySelector<HTMLButtonElement>('#skill-clone');
+const labelSkillClone = document.querySelector<HTMLElement>('#skill-clone-label');
+
+btnSkillRewind?.addEventListener('click', () => {
+  closeMenus();
+  hideRunCard();
+  if (vfx.startRewind()) {
+    showToast('⏪ 时间逆转：能量倒流回起点');
+    sound.playTurnZap();
+  } else {
+    triggerRandomRun();
+  }
+});
+
+btnSkillChase?.addEventListener('click', () => {
+  closeMenus();
+  hideRunCard();
+  chaseClashFired = false;
+  const goldIds = pickRandomHeroRoute(activeCity);
+  const redIds = pickRandomHeroRoute(activeCity);
+  launchRoute(goldIds);
+  rivalVfx.setSpeedMultiplier(SPEED_PRESETS[speedIdx].mul * 1.02);
+  rivalVfx.start(buildSampledPath(activeCity, redIds, 0.25));
+  showToast('⚔ 极速者追逐：曜金 vs 绯红');
+});
+
+btnSkillClone?.addEventListener('click', () => {
+  closeMenus();
+  hideRunCard();
+  const count = CLONE_TIERS[cloneTierIdx % CLONE_TIERS.length];
+  cloneTierIdx = (cloneTierIdx + 1) % CLONE_TIERS.length;
+  if (labelSkillClone) labelSkillClone.textContent = `${count}重`;
+  cloneSys.start(activeCity, count);
+  triggerRandomRun();
+  showToast(`✦ ${count} 重残影分身已裂变`);
+});
+
 canvas.addEventListener('pointerdown', closeMenus);
 window.addEventListener('resize', resize);
 
@@ -503,7 +554,20 @@ function animate(now: number): void {
   totalTime += dt;
 
   vfx.update(dt, camera);
+  rivalVfx.update(dt, camera);
+  cloneSys.update(dt, totalTime);
   weatherSys.update(dt, totalTime);
+
+  // 双雄追逐：两道极速闪电交汇瞬间触发微震爆发
+  const rTel = rivalVfx.getTelemetry();
+  if (!chaseClashFired && vfx.isRunning() && rTel.running) {
+    const curHead = vfx.getTelemetry().headPos;
+    if (curHead.distanceTo(rTel.headPos) < 10.5 && rTel.progress > 0.25 && rTel.progress < 0.85) {
+      chaseClashFired = true;
+      showToast('⚡ 双雄能量交汇！');
+      sound.playTurnZap();
+    }
+  }
 
   // 更新全城漫游倒计时
   if (roamRemainingSec > 0) {
@@ -544,7 +608,7 @@ function animate(now: number): void {
     weather,
   });
 
-  // 极轻微的阻尼微震屏（起跑爆发 + 急弯 + 高倍速），支持 全景 / 追尾 / 仰拍 三种导演机位
+  // 极轻微的阻尼微震屏（起跑爆发 + 急弯 + 高倍速），支持 全景 / 追尾 两种导演机位
   const camMode = CAM_MODES[camModeIdx].id;
   const aspectPad = (stage.clientWidth || 390) / (stage.clientHeight || 844) > 0.72 ? 4 : 0;
   let targetFov = activeCity.cameraFov + aspectPad;
@@ -574,11 +638,6 @@ function animate(now: number): void {
       }
     }
     targetFov = 50 + Math.min(14, tel.speedNorm * 10) + aspectPad;
-  } else if (camMode === 'hero' && tel.running) {
-    // 低机位仰拍/侧跟：贴近 CBD 大楼峡谷仰看电光劈过地标天际线
-    desiredCamPos.set(42, 16, Math.min(82, Math.max(-96, tel.headPos.z + 32)));
-    desiredCamLook.set(tel.headPos.x * 0.55, 8.5, tel.headPos.z - 8);
-    targetFov = 48 + aspectPad;
   } else {
     desiredCamPos.copy(baseCamPos);
     desiredCamLook.copy(baseCamTarget);

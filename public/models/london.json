@@ -1,0 +1,2775 @@
+{
+  "id": "london",
+  "name": "伦敦",
+  "subtitle": "金融城 · 泰晤士河",
+  "worldWidth": 420,
+  "worldDepth": 470,
+  "cameraPos": [
+    8,
+    130,
+    196
+  ],
+  "cameraTarget": [
+    0,
+    18,
+    -20
+  ],
+  "cameraFov": 46,
+  "nodes": [
+    {
+      "id": "fleet_s9",
+      "x": -46,
+      "z": 98,
+      "kind": "entry"
+    },
+    {
+      "id": "cheap_s9",
+      "x": -22,
+      "z": 98,
+      "kind": "entry"
+    },
+    {
+      "id": "bishop_s9",
+      "x": 0,
+      "z": 98,
+      "kind": "entry"
+    },
+    {
+      "id": "fench_s9",
+      "x": 22,
+      "z": 98,
+      "kind": "entry"
+    },
+    {
+      "id": "tower_h_s9",
+      "x": 46,
+      "z": 98,
+      "kind": "entry"
+    },
+    {
+      "id": "fleet_s8",
+      "x": -46,
+      "z": 68,
+      "kind": "intersection"
+    },
+    {
+      "id": "cheap_s8",
+      "x": -22,
+      "z": 68,
+      "kind": "intersection"
+    },
+    {
+      "id": "bishop_s8",
+      "x": 0,
+      "z": 68,
+      "kind": "intersection"
+    },
+    {
+      "id": "fench_s8",
+      "x": 22,
+      "z": 68,
+      "kind": "intersection"
+    },
+    {
+      "id": "tower_h_s8",
+      "x": 46,
+      "z": 68,
+      "kind": "intersection"
+    },
+    {
+      "id": "fleet_s7",
+      "x": -46,
+      "z": 38,
+      "kind": "intersection"
+    },
+    {
+      "id": "cheap_s7",
+      "x": -22,
+      "z": 38,
+      "kind": "intersection"
+    },
+    {
+      "id": "bishop_s7",
+      "x": 0,
+      "z": 38,
+      "kind": "intersection"
+    },
+    {
+      "id": "fench_s7",
+      "x": 22,
+      "z": 38,
+      "kind": "intersection"
+    },
+    {
+      "id": "tower_h_s7",
+      "x": 46,
+      "z": 38,
+      "kind": "intersection"
+    },
+    {
+      "id": "fleet_s6",
+      "x": -46,
+      "z": 10,
+      "kind": "intersection"
+    },
+    {
+      "id": "cheap_s6",
+      "x": -22,
+      "z": 10,
+      "kind": "intersection"
+    },
+    {
+      "id": "bishop_s6",
+      "x": 0,
+      "z": 10,
+      "kind": "intersection"
+    },
+    {
+      "id": "fench_s6",
+      "x": 22,
+      "z": 10,
+      "kind": "intersection"
+    },
+    {
+      "id": "tower_h_s6",
+      "x": 46,
+      "z": 10,
+      "kind": "intersection"
+    },
+    {
+      "id": "fleet_s5",
+      "x": -46,
+      "z": -18,
+      "kind": "intersection"
+    },
+    {
+      "id": "cheap_s5",
+      "x": -22,
+      "z": -18,
+      "kind": "intersection"
+    },
+    {
+      "id": "bishop_s5",
+      "x": 0,
+      "z": -18,
+      "kind": "intersection"
+    },
+    {
+      "id": "fench_s5",
+      "x": 22,
+      "z": -18,
+      "kind": "intersection"
+    },
+    {
+      "id": "tower_h_s5",
+      "x": 46,
+      "z": -18,
+      "kind": "intersection"
+    },
+    {
+      "id": "fleet_s4",
+      "x": -46,
+      "z": -48,
+      "kind": "intersection"
+    },
+    {
+      "id": "cheap_s4",
+      "x": -22,
+      "z": -48,
+      "kind": "intersection"
+    },
+    {
+      "id": "bishop_s4",
+      "x": 0,
+      "z": -48,
+      "kind": "intersection"
+    },
+    {
+      "id": "fench_s4",
+      "x": 22,
+      "z": -48,
+      "kind": "intersection"
+    },
+    {
+      "id": "tower_h_s4",
+      "x": 46,
+      "z": -48,
+      "kind": "intersection"
+    },
+    {
+      "id": "fleet_s3",
+      "x": -46,
+      "z": -82,
+      "kind": "intersection"
+    },
+    {
+      "id": "cheap_s3",
+      "x": -22,
+      "z": -82,
+      "kind": "intersection"
+    },
+    {
+      "id": "bishop_s3",
+      "x": 0,
+      "z": -82,
+      "kind": "intersection"
+    },
+    {
+      "id": "fench_s3",
+      "x": 22,
+      "z": -82,
+      "kind": "intersection"
+    },
+    {
+      "id": "tower_h_s3",
+      "x": 46,
+      "z": -82,
+      "kind": "intersection"
+    },
+    {
+      "id": "fleet_s2",
+      "x": -46,
+      "z": -122,
+      "kind": "intersection"
+    },
+    {
+      "id": "cheap_s2",
+      "x": -22,
+      "z": -122,
+      "kind": "intersection"
+    },
+    {
+      "id": "bishop_s2",
+      "x": 0,
+      "z": -122,
+      "kind": "intersection"
+    },
+    {
+      "id": "fench_s2",
+      "x": 22,
+      "z": -122,
+      "kind": "intersection"
+    },
+    {
+      "id": "tower_h_s2",
+      "x": 46,
+      "z": -122,
+      "kind": "intersection"
+    },
+    {
+      "id": "fleet_s1",
+      "x": -46,
+      "z": -166,
+      "kind": "intersection"
+    },
+    {
+      "id": "cheap_s1",
+      "x": -22,
+      "z": -166,
+      "kind": "intersection"
+    },
+    {
+      "id": "bishop_s1",
+      "x": 0,
+      "z": -166,
+      "kind": "intersection"
+    },
+    {
+      "id": "fench_s1",
+      "x": 22,
+      "z": -166,
+      "kind": "intersection"
+    },
+    {
+      "id": "tower_h_s1",
+      "x": 46,
+      "z": -166,
+      "kind": "intersection"
+    },
+    {
+      "id": "fleet_far1",
+      "x": -46,
+      "z": -212,
+      "kind": "exit"
+    },
+    {
+      "id": "cheap_far1",
+      "x": -22,
+      "z": -212,
+      "kind": "exit"
+    },
+    {
+      "id": "bishop_far1",
+      "x": 0,
+      "z": -212,
+      "kind": "exit"
+    },
+    {
+      "id": "fench_far1",
+      "x": 22,
+      "z": -212,
+      "kind": "exit"
+    },
+    {
+      "id": "tower_h_far1",
+      "x": 46,
+      "z": -212,
+      "kind": "exit"
+    }
+  ],
+  "edges": [
+    {
+      "from": "fleet_s9",
+      "to": "fleet_s8",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "fleet_s8",
+      "to": "fleet_s7",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "fleet_s7",
+      "to": "fleet_s6",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "fleet_s6",
+      "to": "fleet_s5",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "fleet_s5",
+      "to": "fleet_s4",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "fleet_s4",
+      "to": "fleet_s3",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "fleet_s3",
+      "to": "fleet_s2",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "fleet_s2",
+      "to": "fleet_s1",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "fleet_s1",
+      "to": "fleet_far1",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "cheap_s9",
+      "to": "cheap_s8",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "cheap_s8",
+      "to": "cheap_s7",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "cheap_s7",
+      "to": "cheap_s6",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "cheap_s6",
+      "to": "cheap_s5",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "cheap_s5",
+      "to": "cheap_s4",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "cheap_s4",
+      "to": "cheap_s3",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "cheap_s3",
+      "to": "cheap_s2",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "cheap_s2",
+      "to": "cheap_s1",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "cheap_s1",
+      "to": "cheap_far1",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "bishop_s9",
+      "to": "bishop_s8",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "bishop_s8",
+      "to": "bishop_s7",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "bishop_s7",
+      "to": "bishop_s6",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "bishop_s6",
+      "to": "bishop_s5",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "bishop_s5",
+      "to": "bishop_s4",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "bishop_s4",
+      "to": "bishop_s3",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "bishop_s3",
+      "to": "bishop_s2",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "bishop_s2",
+      "to": "bishop_s1",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "bishop_s1",
+      "to": "bishop_far1",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "fench_s9",
+      "to": "fench_s8",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "fench_s8",
+      "to": "fench_s7",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "fench_s7",
+      "to": "fench_s6",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "fench_s6",
+      "to": "fench_s5",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "fench_s5",
+      "to": "fench_s4",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "fench_s4",
+      "to": "fench_s3",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "fench_s3",
+      "to": "fench_s2",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "fench_s2",
+      "to": "fench_s1",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "fench_s1",
+      "to": "fench_far1",
+      "width": 4.4,
+      "tier": "street"
+    },
+    {
+      "from": "tower_h_s9",
+      "to": "tower_h_s8",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "tower_h_s8",
+      "to": "tower_h_s7",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "tower_h_s7",
+      "to": "tower_h_s6",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "tower_h_s6",
+      "to": "tower_h_s5",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "tower_h_s5",
+      "to": "tower_h_s4",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "tower_h_s4",
+      "to": "tower_h_s3",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "tower_h_s3",
+      "to": "tower_h_s2",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "tower_h_s2",
+      "to": "tower_h_s1",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "tower_h_s1",
+      "to": "tower_h_far1",
+      "width": 5.0,
+      "tier": "arterial"
+    },
+    {
+      "from": "fleet_s9",
+      "to": "cheap_s9",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "cheap_s9",
+      "to": "bishop_s9",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "bishop_s9",
+      "to": "fench_s9",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "fench_s9",
+      "to": "tower_h_s9",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "fleet_s8",
+      "to": "cheap_s8",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "cheap_s8",
+      "to": "bishop_s8",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "bishop_s8",
+      "to": "fench_s8",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "fench_s8",
+      "to": "tower_h_s8",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "fleet_s7",
+      "to": "cheap_s7",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "cheap_s7",
+      "to": "bishop_s7",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "bishop_s7",
+      "to": "fench_s7",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "fench_s7",
+      "to": "tower_h_s7",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "fleet_s6",
+      "to": "cheap_s6",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "cheap_s6",
+      "to": "bishop_s6",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "bishop_s6",
+      "to": "fench_s6",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "fench_s6",
+      "to": "tower_h_s6",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "fleet_s5",
+      "to": "cheap_s5",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "cheap_s5",
+      "to": "bishop_s5",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "bishop_s5",
+      "to": "fench_s5",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "fench_s5",
+      "to": "tower_h_s5",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "fleet_s4",
+      "to": "cheap_s4",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "cheap_s4",
+      "to": "bishop_s4",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "bishop_s4",
+      "to": "fench_s4",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "fench_s4",
+      "to": "tower_h_s4",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "fleet_s3",
+      "to": "cheap_s3",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "cheap_s3",
+      "to": "bishop_s3",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "bishop_s3",
+      "to": "fench_s3",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "fench_s3",
+      "to": "tower_h_s3",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "fleet_s2",
+      "to": "cheap_s2",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "cheap_s2",
+      "to": "bishop_s2",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "bishop_s2",
+      "to": "fench_s2",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "fench_s2",
+      "to": "tower_h_s2",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "fleet_s1",
+      "to": "cheap_s1",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "cheap_s1",
+      "to": "bishop_s1",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "bishop_s1",
+      "to": "fench_s1",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "fench_s1",
+      "to": "tower_h_s1",
+      "width": 4.8,
+      "tier": "arterial"
+    },
+    {
+      "from": "fleet_far1",
+      "to": "cheap_far1",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "cheap_far1",
+      "to": "bishop_far1",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "bishop_far1",
+      "to": "fench_far1",
+      "width": 4.2,
+      "tier": "street"
+    },
+    {
+      "from": "fench_far1",
+      "to": "tower_h_far1",
+      "width": 4.2,
+      "tier": "street"
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "the_shard",
+      "name": "碎片大厦 (The Shard)",
+      "kind": "setback_tower",
+      "x": 0,
+      "z": 66,
+      "width": 12.6,
+      "depth": 12.6,
+      "height": 94
+    },
+    {
+      "id": "gherkin",
+      "name": "小黄瓜 (The Gherkin)",
+      "kind": "setback_tower",
+      "x": 22,
+      "z": -16,
+      "width": 10.6,
+      "depth": 10.6,
+      "height": 68
+    },
+    {
+      "id": "ldn_cheese",
+      "name": "奶酪刨大楼",
+      "kind": "setback_tower",
+      "x": 0,
+      "z": -18,
+      "width": 10.6,
+      "depth": 10.2,
+      "height": 74
+    },
+    {
+      "id": "ldn_22",
+      "name": "22 Bishopsgate",
+      "kind": "setback_tower",
+      "x": -18,
+      "z": -16,
+      "width": 11.4,
+      "depth": 10.6,
+      "height": 78
+    },
+    {
+      "id": "ldn_walkie",
+      "name": "对讲机大楼",
+      "kind": "setback_tower",
+      "x": 16,
+      "z": -4,
+      "width": 9.8,
+      "depth": 9.8,
+      "height": 58
+    }
+  ],
+  "blocks": [
+    {
+      "x": -34.0,
+      "z": 83.0,
+      "width": 16.8,
+      "depth": 23.0,
+      "zone": "historic"
+    },
+    {
+      "x": -11.0,
+      "z": 83.0,
+      "width": 14.8,
+      "depth": 23.0,
+      "zone": "historic"
+    },
+    {
+      "x": 11.0,
+      "z": 83.0,
+      "width": 14.8,
+      "depth": 23.0,
+      "zone": "historic"
+    },
+    {
+      "x": 34.0,
+      "z": 83.0,
+      "width": 16.8,
+      "depth": 23.0,
+      "zone": "historic"
+    },
+    {
+      "x": -34.0,
+      "z": 53.0,
+      "width": 16.8,
+      "depth": 23.0,
+      "zone": "historic"
+    },
+    {
+      "x": -11.0,
+      "z": 53.0,
+      "width": 14.8,
+      "depth": 23.0,
+      "zone": "historic"
+    },
+    {
+      "x": 11.0,
+      "z": 53.0,
+      "width": 14.8,
+      "depth": 23.0,
+      "zone": "historic"
+    },
+    {
+      "x": 34.0,
+      "z": 53.0,
+      "width": 16.8,
+      "depth": 23.0,
+      "zone": "historic"
+    },
+    {
+      "x": -34.0,
+      "z": -4.0,
+      "width": 16.8,
+      "depth": 21.0,
+      "zone": "cbd"
+    },
+    {
+      "x": -11.0,
+      "z": -4.0,
+      "width": 14.8,
+      "depth": 21.0,
+      "zone": "cbd"
+    },
+    {
+      "x": 11.0,
+      "z": -4.0,
+      "width": 14.8,
+      "depth": 21.0,
+      "zone": "cbd"
+    },
+    {
+      "x": 34.0,
+      "z": -4.0,
+      "width": 16.8,
+      "depth": 21.0,
+      "zone": "cbd"
+    },
+    {
+      "x": -34.0,
+      "z": -33.0,
+      "width": 16.8,
+      "depth": 23.0,
+      "zone": "cbd"
+    },
+    {
+      "x": -11.0,
+      "z": -33.0,
+      "width": 14.8,
+      "depth": 23.0,
+      "zone": "cbd"
+    },
+    {
+      "x": 11.0,
+      "z": -33.0,
+      "width": 14.8,
+      "depth": 23.0,
+      "zone": "cbd"
+    },
+    {
+      "x": 34.0,
+      "z": -33.0,
+      "width": 16.8,
+      "depth": 23.0,
+      "zone": "cbd"
+    },
+    {
+      "x": -34.0,
+      "z": -65.0,
+      "width": 16.8,
+      "depth": 27.0,
+      "zone": "historic"
+    },
+    {
+      "x": -11.0,
+      "z": -65.0,
+      "width": 14.8,
+      "depth": 27.0,
+      "zone": "historic"
+    },
+    {
+      "x": 11.0,
+      "z": -65.0,
+      "width": 14.8,
+      "depth": 27.0,
+      "zone": "historic"
+    },
+    {
+      "x": 34.0,
+      "z": -65.0,
+      "width": 16.8,
+      "depth": 27.0,
+      "zone": "historic"
+    },
+    {
+      "x": -34.0,
+      "z": -102.0,
+      "width": 16.8,
+      "depth": 33.0,
+      "zone": "historic"
+    },
+    {
+      "x": -11.0,
+      "z": -102.0,
+      "width": 14.8,
+      "depth": 33.0,
+      "zone": "historic"
+    },
+    {
+      "x": 11.0,
+      "z": -102.0,
+      "width": 14.8,
+      "depth": 33.0,
+      "zone": "historic"
+    },
+    {
+      "x": 34.0,
+      "z": -102.0,
+      "width": 16.8,
+      "depth": 33.0,
+      "zone": "historic"
+    },
+    {
+      "x": -34.0,
+      "z": -144.0,
+      "width": 16.8,
+      "depth": 37.0,
+      "zone": "residential"
+    },
+    {
+      "x": -11.0,
+      "z": -144.0,
+      "width": 14.8,
+      "depth": 37.0,
+      "zone": "residential"
+    },
+    {
+      "x": 11.0,
+      "z": -144.0,
+      "width": 14.8,
+      "depth": 37.0,
+      "zone": "residential"
+    },
+    {
+      "x": 34.0,
+      "z": -144.0,
+      "width": 16.8,
+      "depth": 37.0,
+      "zone": "residential"
+    },
+    {
+      "x": -34.0,
+      "z": -189.0,
+      "width": 16.8,
+      "depth": 39.0,
+      "zone": "residential"
+    },
+    {
+      "x": -11.0,
+      "z": -189.0,
+      "width": 14.8,
+      "depth": 39.0,
+      "zone": "residential"
+    },
+    {
+      "x": 11.0,
+      "z": -189.0,
+      "width": 14.8,
+      "depth": 39.0,
+      "zone": "residential"
+    },
+    {
+      "x": 34.0,
+      "z": -189.0,
+      "width": 16.8,
+      "depth": 39.0,
+      "zone": "residential"
+    },
+    {
+      "x": -168,
+      "z": 106,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -168,
+      "z": 87,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -168,
+      "z": 68,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -168,
+      "z": 11,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -168,
+      "z": -8,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -168,
+      "z": -27,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -168,
+      "z": -46,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -168,
+      "z": -65,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -168,
+      "z": -84,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -168,
+      "z": -103,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -168,
+      "z": -122,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -168,
+      "z": -141,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -168,
+      "z": -160,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -168,
+      "z": -179,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -168,
+      "z": -198,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -168,
+      "z": -217,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -168,
+      "z": -236,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -168,
+      "z": -255,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -149,
+      "z": 106,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -149,
+      "z": 87,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -149,
+      "z": 68,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -149,
+      "z": 11,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -149,
+      "z": -8,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -149,
+      "z": -27,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -149,
+      "z": -46,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -149,
+      "z": -65,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -149,
+      "z": -84,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -149,
+      "z": -103,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -149,
+      "z": -122,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -149,
+      "z": -141,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -149,
+      "z": -160,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -149,
+      "z": -179,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -149,
+      "z": -198,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -149,
+      "z": -217,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -149,
+      "z": -236,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -149,
+      "z": -255,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -130,
+      "z": 106,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -130,
+      "z": 87,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -130,
+      "z": 68,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -130,
+      "z": 11,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -130,
+      "z": -8,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -130,
+      "z": -27,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -130,
+      "z": -46,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -130,
+      "z": -65,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -130,
+      "z": -84,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -130,
+      "z": -103,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -130,
+      "z": -122,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -130,
+      "z": -141,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -130,
+      "z": -160,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -130,
+      "z": -179,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -130,
+      "z": -198,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -130,
+      "z": -217,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -130,
+      "z": -236,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -130,
+      "z": -255,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -111,
+      "z": 106,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -111,
+      "z": 87,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -111,
+      "z": 68,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -111,
+      "z": 11,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -111,
+      "z": -8,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -111,
+      "z": -27,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -111,
+      "z": -46,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -111,
+      "z": -65,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -111,
+      "z": -84,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -111,
+      "z": -103,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -111,
+      "z": -122,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -111,
+      "z": -141,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -111,
+      "z": -160,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -111,
+      "z": -179,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -111,
+      "z": -198,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -111,
+      "z": -217,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -111,
+      "z": -236,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -111,
+      "z": -255,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -92,
+      "z": 106,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -92,
+      "z": 87,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -92,
+      "z": 68,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -92,
+      "z": 11,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -92,
+      "z": -8,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -92,
+      "z": -27,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -92,
+      "z": -46,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -92,
+      "z": -65,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -92,
+      "z": -84,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -92,
+      "z": -103,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -92,
+      "z": -122,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -92,
+      "z": -141,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -92,
+      "z": -160,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -92,
+      "z": -179,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -92,
+      "z": -198,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -92,
+      "z": -217,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -92,
+      "z": -236,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -92,
+      "z": -255,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -73,
+      "z": 106,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -73,
+      "z": 87,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -73,
+      "z": 68,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -73,
+      "z": 11,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -73,
+      "z": -8,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -73,
+      "z": -27,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -73,
+      "z": -46,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -73,
+      "z": -65,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -73,
+      "z": -84,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -73,
+      "z": -103,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": -73,
+      "z": -122,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -73,
+      "z": -141,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -73,
+      "z": -160,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -73,
+      "z": -179,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -73,
+      "z": -198,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -73,
+      "z": -217,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -73,
+      "z": -236,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": -73,
+      "z": -255,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 58,
+      "z": 106,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 58,
+      "z": 87,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 58,
+      "z": 68,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 58,
+      "z": 11,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 58,
+      "z": -8,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 58,
+      "z": -27,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 58,
+      "z": -46,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 58,
+      "z": -65,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 58,
+      "z": -84,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 58,
+      "z": -103,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 58,
+      "z": -122,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 58,
+      "z": -141,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 58,
+      "z": -160,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 58,
+      "z": -179,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 58,
+      "z": -198,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 58,
+      "z": -217,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 58,
+      "z": -236,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 58,
+      "z": -255,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 77,
+      "z": 106,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 77,
+      "z": 87,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 77,
+      "z": 68,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 77,
+      "z": 11,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 77,
+      "z": -8,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 77,
+      "z": -27,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 77,
+      "z": -46,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 77,
+      "z": -65,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 77,
+      "z": -84,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 77,
+      "z": -103,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 77,
+      "z": -122,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 77,
+      "z": -141,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 77,
+      "z": -160,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 77,
+      "z": -179,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 77,
+      "z": -198,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 77,
+      "z": -217,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 77,
+      "z": -236,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 77,
+      "z": -255,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 96,
+      "z": 106,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 96,
+      "z": 87,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 96,
+      "z": 68,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 96,
+      "z": 11,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 96,
+      "z": -8,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 96,
+      "z": -27,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 96,
+      "z": -46,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 96,
+      "z": -65,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 96,
+      "z": -84,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 96,
+      "z": -103,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 96,
+      "z": -122,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 96,
+      "z": -141,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 96,
+      "z": -160,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 96,
+      "z": -179,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 96,
+      "z": -198,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 96,
+      "z": -217,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 96,
+      "z": -236,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 96,
+      "z": -255,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 115,
+      "z": 106,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 115,
+      "z": 87,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 115,
+      "z": 68,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 115,
+      "z": 11,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 115,
+      "z": -8,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 115,
+      "z": -27,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 115,
+      "z": -46,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 115,
+      "z": -65,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 115,
+      "z": -84,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 115,
+      "z": -103,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 115,
+      "z": -122,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 115,
+      "z": -141,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 115,
+      "z": -160,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 115,
+      "z": -179,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 115,
+      "z": -198,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 115,
+      "z": -217,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 115,
+      "z": -236,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 115,
+      "z": -255,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 134,
+      "z": 106,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 134,
+      "z": 87,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 134,
+      "z": 68,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 134,
+      "z": 11,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 134,
+      "z": -8,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 134,
+      "z": -27,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 134,
+      "z": -46,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 134,
+      "z": -65,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 134,
+      "z": -84,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 134,
+      "z": -103,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 134,
+      "z": -122,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 134,
+      "z": -141,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 134,
+      "z": -160,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 134,
+      "z": -179,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 134,
+      "z": -198,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 134,
+      "z": -217,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 134,
+      "z": -236,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 134,
+      "z": -255,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 153,
+      "z": 106,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 153,
+      "z": 87,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 153,
+      "z": 68,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 153,
+      "z": 11,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 153,
+      "z": -8,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 153,
+      "z": -27,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 153,
+      "z": -46,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 153,
+      "z": -65,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 153,
+      "z": -84,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 153,
+      "z": -103,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "historic"
+    },
+    {
+      "x": 153,
+      "z": -122,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 153,
+      "z": -141,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 153,
+      "z": -160,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 153,
+      "z": -179,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 153,
+      "z": -198,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 153,
+      "z": -217,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 153,
+      "z": -236,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    },
+    {
+      "x": 153,
+      "z": -255,
+      "width": 16.5,
+      "depth": 16.5,
+      "zone": "residential"
+    }
+  ],
+  "freewayCurves": [
+    {
+      "points": [
+        [
+          -175,
+          6.2,
+          34
+        ],
+        [
+          -30,
+          7.2,
+          34
+        ],
+        [
+          30,
+          7.2,
+          34
+        ],
+        [
+          175,
+          6.0,
+          34
+        ]
+      ],
+      "width": 8.4
+    }
+  ],
+  "heroFallbackRoute": [
+    "bishop_s9",
+    "bishop_s8",
+    "bishop_s7",
+    "fench_s7",
+    "fench_s6",
+    "fench_s5",
+    "bishop_s5",
+    "bishop_s4",
+    "fench_s4",
+    "fench_s3",
+    "fench_s2",
+    "bishop_s2",
+    "bishop_s1",
+    "fench_s1",
+    "fench_far1"
+  ],
+  "recommendedRoutes": [
+    {
+      "id": "london_landmarks",
+      "name": "碎片跨河",
+      "desc": "越过碎片大厦飞渡泰晤士河直冲金融城",
+      "nodeIds": [
+        "bishop_s9",
+        "bishop_s8",
+        "bishop_s7",
+        "fench_s7",
+        "fench_s6",
+        "fench_s5",
+        "bishop_s5",
+        "bishop_s4",
+        "fench_s4",
+        "fench_s3",
+        "fench_s2",
+        "bishop_s2",
+        "bishop_s1",
+        "fench_s1",
+        "fench_far1"
+      ]
+    },
+    {
+      "id": "london_zigzag",
+      "name": "金融城蛇形",
+      "desc": "在小黄瓜与奶酪刨间极限 S 弯",
+      "nodeIds": [
+        "fleet_s9",
+        "cheap_s9",
+        "bishop_s9",
+        "fench_s9",
+        "tower_h_s9",
+        "tower_h_s8",
+        "fench_s8",
+        "bishop_s8",
+        "cheap_s8",
+        "fleet_s8",
+        "fleet_s7",
+        "cheap_s7",
+        "bishop_s7",
+        "fench_s7",
+        "tower_h_s7",
+        "tower_h_s6",
+        "fench_s6",
+        "bishop_s6",
+        "cheap_s6",
+        "fleet_s6",
+        "fleet_s5",
+        "cheap_s5",
+        "bishop_s5",
+        "fench_s5",
+        "tower_h_s5",
+        "tower_h_s4",
+        "fench_s4",
+        "bishop_s4",
+        "cheap_s4",
+        "fleet_s4",
+        "fleet_s3",
+        "cheap_s3",
+        "bishop_s3",
+        "fench_s3",
+        "tower_h_s3",
+        "tower_h_s2",
+        "tower_h_s1",
+        "fench_s1",
+        "bishop_s1",
+        "cheap_s1",
+        "fleet_s1",
+        "fleet_far1"
+      ]
+    },
+    {
+      "id": "london_flank",
+      "name": "伦敦塔绕行",
+      "desc": "沿泰晤士北岸切入玻璃塔簇",
+      "nodeIds": [
+        "fleet_s9",
+        "fleet_s8",
+        "fleet_s7",
+        "fleet_s6",
+        "cheap_s6",
+        "bishop_s6",
+        "bishop_s5",
+        "bishop_s4",
+        "bishop_s3",
+        "bishop_s2",
+        "bishop_s1",
+        "bishop_far1"
+      ]
+    },
+    {
+      "id": "london_axis",
+      "name": "泰晤士中轴",
+      "desc": "笔直爆冲贯穿新旧伦敦",
+      "nodeIds": [
+        "bishop_s9",
+        "bishop_s8",
+        "bishop_s7",
+        "bishop_s6",
+        "bishop_s5",
+        "bishop_s4",
+        "bishop_s3",
+        "bishop_s2",
+        "bishop_s1",
+        "bishop_far1"
+      ]
+    }
+  ]
+}

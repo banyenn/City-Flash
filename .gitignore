@@ -3,3 +3,6 @@ dist
 .DS_Store
 *.log
 .vite
+__pycache__
+.douyin-pkg
+city-flash-douyin.zip

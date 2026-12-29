@@ -154,6 +154,7 @@ export class RunnerVfxSystem {
   private baseDuration = HERO_DURATION; // 按路径真实弧长动态计算，横向穿梭越丰富体验越充分
   private speedMultiplier = 1.0; // 1.0x / 1.5x / 2.0x
   private running = false;
+  private rewinding = false;
   private trail: TrailSample[] = [];
   private sparks: Spark[] = [];
   private lastSampleDist = -1;
@@ -418,11 +419,30 @@ export class RunnerVfxSystem {
     this.baseDuration = THREE.MathUtils.clamp(path.totalLength / 68, 7.2, 13.0);
     this.elapsed = 0;
     this.running = true;
+    this.rewinding = false;
     this.completedFired = false;
     this.trail = [];
     this.sparks = [];
     this.lastSampleDist = -1;
     this.shakeImpulse = 0.72; // 起跑瞬间给一记微震爆发感
+  }
+
+  /** 时间逆转：沿当前路径从终点倒退回起跑点（零额外内存录制，复用确定性弧长参数） */
+  public startRewind(): boolean {
+    if (!this.path) return false;
+    if (this.elapsed < 0.15) {
+      this.elapsed = this.baseDuration / this.speedMultiplier;
+    }
+    this.rewinding = true;
+    this.running = true;
+    this.completedFired = false;
+    this.trail = [];
+    this.shakeImpulse = 0.58;
+    return true;
+  }
+
+  public isRewinding(): boolean {
+    return this.rewinding;
   }
 
   public isRunning(): boolean {
@@ -477,13 +497,17 @@ export class RunnerVfxSystem {
 
     const duration = this.baseDuration / this.speedMultiplier;
     if (this.running) {
-      this.elapsed += dt;
+      if (this.rewinding) {
+        this.elapsed = Math.max(0, this.elapsed - dt * 1.35);
+      } else {
+        this.elapsed += dt;
+      }
     }
 
-    const u = Math.min(1, this.elapsed / duration);
+    const u = THREE.MathUtils.clamp(this.elapsed / duration, 0, 1);
     const s = tensionProgress(u);
     const dist = s * this.path.totalLength;
-    const activeHead = this.running && u < 0.94;
+    const activeHead = this.running && (this.rewinding ? u > 0.02 : u < 0.94);
     const sample = samplePointOnPath(this.path, dist);
     const headPos = sample.pos;
     const camDist = camera.position.distanceTo(headPos);
@@ -644,7 +668,12 @@ export class RunnerVfxSystem {
     this.updateSparksBuffer();
 
     // 到达且尾迹完全消退 → 自动停稳并通知展示战绩卡 / 漫游续跑
-    if (this.running && u >= 1 && this.trail.length === 0 && this.sparks.length === 0) {
+    if (this.running && this.rewinding && u <= 0.005) {
+      this.rewinding = false;
+      this.running = false;
+      this.trail = [];
+      this.sparks = [];
+    } else if (this.running && !this.rewinding && u >= 1 && this.trail.length === 0 && this.sparks.length === 0) {
       this.running = false;
       if (!this.completedFired) {
         this.completedFired = true;
