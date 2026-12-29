@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"
+    />
+    <title>城市穿越 · 洛杉矶 3D</title>
+  </head>
+  <body>
+    <main id="stage">
+      <canvas id="scene-canvas" aria-label="洛杉矶 3D 城市穿越"></canvas>
+
+      <!-- 城市标题 + 开场钩子：短暂浮现后淡出，不常驻遮挡 -->
+      <header id="city-badge" class="city-badge" aria-live="polite">
+        <span class="city-name">洛杉矶</span>
+        <span class="city-sub">你能画出更快的穿城路线吗？</span>
+      </header>
+
+      <!-- 跑完轻浮战绩卡（不遮挡主体，支持一键追尾重看刚才的路） -->
+      <div id="run-card" class="run-card" hidden aria-live="polite">
+        <div class="run-card-meta">
+          <strong id="run-title">峡谷折返</strong>
+          <span id="run-stats">7.8s · 8 处急弯</span>
+        </div>
+        <div class="run-card-btns">
+          <button id="btn-replay-chase" class="run-chip primary" type="button">🎥 追尾重看</button>
+          <button id="btn-replay-random" class="run-chip" type="button">⚡ 再来</button>
+          <button id="btn-share-run" class="run-chip" type="button">📤 海报</button>
+        </div>
+      </div>
+
+      <!-- 全城漫游倒计时角标 -->
+      <div id="roam-pill" class="roam-pill" hidden>
+        <span id="roam-text">漫游 30s</span>
+        <button id="btn-roam-stop" type="button" aria-label="退出漫游">×</button>
+      </div>
+
+      <!-- 抖音小站态 5 颗黄金按钮栈：右上安全区竖排，子菜单向左展开 -->
+      <nav id="hud-rail" class="hud-rail" data-hud-profile="douyin_feed" aria-label="控制面板">
+        <button id="btn-rerun" class="hud-rail-btn" type="button" title="一键随机起终点穿越">
+          <span class="hud-rail-icon">⚡</span>
+          <span class="hud-rail-label">穿越</span>
+        </button>
+
+        <button id="btn-route" class="hud-rail-btn" type="button" title="点选或手绘路线">
+          <span class="hud-rail-icon">🗺</span>
+          <span class="hud-rail-label">路线</span>
+        </button>
+
+        <button id="btn-cam" class="hud-rail-btn" type="button" title="切换镜头视角">
+          <span class="hud-rail-icon">🎥</span>
+          <span id="cam-label" class="hud-rail-label">全景</span>
+        </button>
+
+        <div class="hud-anchor">
+          <button id="btn-city" class="hud-rail-btn" type="button" title="切换城市" aria-expanded="false">
+            <span class="hud-rail-icon">🏙</span>
+            <span id="city-label" class="hud-rail-label">洛杉矶</span>
+          </button>
+          <div id="menu-city" class="hud-more-menu" hidden></div>
+        </div>
+
+        <div class="hud-anchor">
+          <button id="btn-settings" class="hud-rail-btn" type="button" title="场景与设定" aria-expanded="false">
+            <span id="suit-dot" class="suit-swatch-icon"></span>
+            <span class="hud-rail-label">设定</span>
+          </button>
+          <div id="menu-settings" class="hud-more-menu settings-panel" hidden>
+            <div class="panel-label">氛围套餐（一键切换）</div>
+            <button class="hud-more-item" data-preset="rain_gold_chase" type="button">🌧 雨夜曜金 · 追尾</button>
+            <button class="hud-more-item" data-preset="fog_cyan_aerial" type="button">🌫 雾夜冰青 · 全景</button>
+            <button class="hud-more-item" data-preset="snow_crimson_hero" type="button">❄ 雪昼绯红 · 仰拍</button>
+
+            <hr class="hud-divider" />
+            <div class="panel-label">速度 / 昼夜</div>
+            <div class="seg-row">
+              <button class="seg-btn active" data-speed="0" type="button">1× 标准</button>
+              <button class="seg-btn" data-speed="1" type="button">1.5× 疾速</button>
+              <button class="seg-btn" data-speed="2" type="button">2× 神速</button>
+            </div>
+            <div class="seg-row">
+              <button class="seg-btn active" data-time="night" type="button">🌙 夜景</button>
+              <button class="seg-btn" data-time="day" type="button">☀ 日间</button>
+            </div>
+
+            <div class="panel-label">天气</div>
+            <div class="seg-row">
+              <button class="seg-btn active" data-weather="clear" type="button">晴</button>
+              <button class="seg-btn" data-weather="rain" type="button">雨</button>
+              <button class="seg-btn" data-weather="fog" type="button">雾</button>
+              <button class="seg-btn" data-weather="snow" type="button">雪</button>
+            </div>
+
+            <div class="panel-label">战衣电光</div>
+            <div class="seg-row">
+              <button class="seg-btn active" data-suit="gold" type="button"><i class="dot" style="background:#ffd25a"></i>金</button>
+              <button class="seg-btn" data-suit="cyan" type="button"><i class="dot" style="background:#5be3ff"></i>青</button>
+              <button class="seg-btn" data-suit="crimson" type="button"><i class="dot" style="background:#ff4848"></i>红</button>
+              <button class="seg-btn" data-suit="violet" type="button"><i class="dot" style="background:#c98aff"></i>紫</button>
+            </div>
+
+            <div class="panel-label">全城漫游（自动连跑）</div>
+            <div class="seg-row">
+              <button class="seg-btn" data-roam="30" type="button">漫游 30s</button>
+              <button class="seg-btn" data-roam="60" type="button">漫游 60s</button>
+            </div>
+
+            <hr class="hud-divider" />
+            <button id="btn-music-style" class="hud-more-item active" type="button">配乐：混合定稿</button>
+            <button id="btn-debug-roads" class="hud-more-item" type="button">路网参考线：关</button>
+            <button id="btn-safe-guides" class="hud-more-item" type="button">抖音安全框：关</button>
+          </div>
+        </div>
+      </nav>
+
+      <!-- 可选验收安全框（默认关闭，开启后标出抖音右侧原生互动栏与底部文案区） -->
+      <div id="safe-guides" class="safe-guides" hidden>
+        <div class="guide-right">抖音原生互动栏区</div>
+        <div class="guide-bottom">抖音底部文案与导航区（已完整避让）</div>
+      </div>
+
+      <!-- 城市热插拔轻量提示条 -->
+      <div id="toast" class="toast" role="status" hidden></div>
+
+      <!-- 缩略图路线规划弹窗（点选起终点 + 沿街手绘 + 指尖放大镜 + 闪电充能出发） -->
+      <dialog id="planner" class="planner-dialog" aria-label="规划穿越路线">
+        <div class="planner-head">
+          <h2>规划路线</h2>
+          <div class="planner-modes" role="group" aria-label="路线输入模式">
+            <button id="planner-mode-rec" class="mode-pill active" type="button" aria-pressed="true">推荐</button>
+            <button id="planner-mode-tap" class="mode-pill" type="button" aria-pressed="false">点选</button>
+            <button id="planner-mode-draw" class="mode-pill" type="button" aria-pressed="false">手绘</button>
+          </div>
+          <button id="planner-close" class="planner-close" type="button" aria-label="关闭">×</button>
+        </div>
+        <p id="planner-step" class="planner-step" role="status">点选推荐路线，轻触 ⚡ 出发</p>
+        <div id="planner-recs" class="planner-recs" role="list" aria-label="推荐路线列表"></div>
+        <div class="planner-map-wrap">
+          <canvas id="planner-map" class="planner-map" aria-label="城市俯视路线图"></canvas>
+          <canvas id="planner-loupe" class="planner-loupe" hidden aria-hidden="true"></canvas>
+        </div>
+        <div class="planner-actions">
+          <div class="planner-tools">
+            <button id="planner-alt" class="tool-btn" type="button" disabled>换一条</button>
+            <button id="planner-undo" class="tool-btn" type="button" disabled>撤回</button>
+            <button id="planner-clear" class="tool-btn" type="button" disabled>重画</button>
+          </div>
+          <button id="planner-bolt" class="bolt-btn" type="button" aria-label="确认路线并出发" disabled>ϟ</button>
+        </div>
+      </dialog>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
